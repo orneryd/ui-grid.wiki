@@ -3,8 +3,8 @@ _Dependencies:_
 * angular.js
 * jQuery
 
-Basic Setup:_
-
+## Basic Setup:
+_index.html_
 ```html
 <html>
 <head>
