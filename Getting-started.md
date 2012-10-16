@@ -32,3 +32,5 @@ _main.js:_
     $scope.gridOptions = { data : $scope.myData };
 }
 ```
+
+Check out the Options page for an explanation of options.
