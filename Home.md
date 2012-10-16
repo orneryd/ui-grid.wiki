@@ -7,7 +7,7 @@ Try the [Getting Started](https://github.com/Crash8308/ng-grid/wiki/Getting-star
 #### Looking for more? ####
 Check these out:
 
-* [Configuration](https://github.com/Crash8308/ng-grid/wiki/Configuration)
+* [Configuration](https://github.com/Crash8308/ng-grid/wiki/Options)
 * [Defining Columns](https://github.com/Crash8308/ng-grid/wiki/Defining-Columns)
 * [Custom Cell and Row Templates](https://github.com/Crash8308/ng-grid/wiki/About-Custom-Templates)
 * [Column Sorting and Filtering](https://github.com/Crash8308/ng-grid/wiki/Column-Sorting-and-Filtering)
