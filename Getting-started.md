@@ -1,0 +1,34 @@
+ng-grid is a datagrid similar to koGrid or slickgrid. it is a high-performant datagrid using virtualization for rendering rows and really shines when you have lots of rows. 
+_Dependencies:_
+* angular.js
+* jQuery
+
+Basic Setup:_
+
+```html
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="../ng-grid.css" /> 
+    <script type="text/javascript" src="../lib/angular.js"></script>
+    <script type="text/javascript" src="../lib/jquery-1.8.2.min.js"></script>
+    <script type="text/javascript" src="../ng-grid-1.0.0.debug.js"></script>
+    <script type="text/javascript" src="main.js"></script>
+</head>
+<body ng-controller="bodyController">
+    <div ng-app="ngGrid"  ng-grid="gridOptions">
+    </div>
+</body>
+</html>
+```
+_main.js:_
+```javascript
+
+ function bodyController($scope) {
+    $scope.myData = [{name: "Moroni", age: 50},
+                     {name: "Tiancum", age: 43},
+                     {name: "Jacob", age: 27},
+                     {name: "Nephi", age: 29},
+                     {name: "Enos", age: 34}];
+    $scope.gridOptions = { data : $scope.myData };
+}
+```
