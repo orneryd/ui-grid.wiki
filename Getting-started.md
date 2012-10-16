@@ -33,4 +33,4 @@ _main.js:_
 }
 ```
 
-Check out the Options page for an explanation of options.
+Check out the [Options page](https://github.com/Crash8308/ng-grid/wiki/Options) for an explanation of options.
