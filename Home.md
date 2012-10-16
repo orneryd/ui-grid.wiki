@@ -9,8 +9,8 @@ Check these out:
 
 * [Configuration Options](https://github.com/Crash8308/ng-grid/wiki/Configuration-Options)
 * [Defining Columns](https://github.com/Crash8308/ng-grid/wiki/Defining-Columns)
-* [Templating your Rows and Cells](https://github.com/Crash8308/ng-grid/wiki/About-Custom-Templates)
-* [Column Sorting and Filtering](https://github.com/Crash8308/ng-grid/wiki/Column-Sorting-and-Filtering)
+* [Templating your Rows and Cells](https://github.com/Crash8308/ng-grid/wiki/Templating)
+* [Column Sorting and Filtering](https://github.com/Crash8308/ng-grid/wiki/Sorting-and-Filtering)
 
 ***
 #### Examples ####
