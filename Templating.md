@@ -22,7 +22,7 @@ Default Cell Template:
 ```html
 <div>{{row.entity[col.field]}}</div>
 ```
-
+Example:
 ```javascript
     $scope.gridOptions = {
         data: self.myData,
