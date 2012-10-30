@@ -49,7 +49,7 @@ Example:
     $scope.gridOptions = {
         data: self.myData,
         columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90, 
-headerCellTemplate: '  <div ng-click="col.sort()" ng-class="{ 'ngSorted': !noSortVisible }">'+
+headerCellTemplate: '  <div ng-click="col.sort()" ng-class="{ \'ngSorted\': !noSortVisible }">'+
 '      <span class="ngHeaderText">{{col.displayName}}</span>'+
 '      <div class="ngSortButtonDown" ng-show="col.showSortButtonDown()"></div>'+
 '      <div class="ngSortButtonUp" ng-show="col.showSortButtonUp()"></div>'+
