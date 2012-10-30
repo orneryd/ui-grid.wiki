@@ -13,6 +13,7 @@ Example:
  };
 ```
 That way you can add styling
+
 __Cell Templates__
 ***
 Default Cell Template:
@@ -28,6 +29,7 @@ Example:
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' ]
  };
 ```
+
 __Header Cell Templates__
 ***
 Default Cell Template:
