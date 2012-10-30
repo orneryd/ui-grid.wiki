@@ -17,5 +17,5 @@ Check these out:
 Check out the [Examples](https://github.com/Crash8308/ng-grid/wiki/Examples)
 
 ***
-#### Interested in Contributing or Building KoGrid yourself? ####
+#### Interested in Contributing or Building ng-grid yourself? ####
 Check out [Contributing to ng-grid](https://github.com/Crash8308/ng-grid/wiki/Contributing-to-ng-grid)
