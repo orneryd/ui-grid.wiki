@@ -26,6 +26,8 @@ defaults = {
         enableColumnResize: true, // FUTURE - enable the ability to resize columns.
         beforeSelectionChange: function () {}, // callback if you want to inspect something before selection
         afterSelectionChange: function () {} // callback if you want to validate something after selection.
+        rowTemplate: undefined, // Define a row Template to customize output
+        headerRowTemplate: undefined // define a header row template for further customization.
 }
 ```
 Most of the options are pretty self explanatory.
