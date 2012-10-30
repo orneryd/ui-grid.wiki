@@ -49,15 +49,15 @@ Example:
     $scope.gridOptions = {
         data: self.myData,
         columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90, 
-        headerCellTemplate: '  <div ng-click="col.sort()" ng-class="{ ngSorted: !noSortVisible }">'+
-                            '      <span class="ngHeaderText">{{col.displayName}}</span>'+
-                            '      <div class="ngSortButtonDown" ng-show="col.showSortButtonDown()"></div>'+
-                            '      <div class="ngSortButtonUp" ng-show="col.showSortButtonUp()"></div>'+
-                            '  </div>'+
-                            '  <div class="ngHeaderGrip" ng-show="allowResize" ng-mouseDown="gripOnMouseDown()"></div>'+
-                            '  <div ng-show="_filterVisible">'+
-                            '      <input type="text" ng-model="col.filter" style="width: 80%" tabindex="1" />'+
-                            '  </div>' },
+        headerCellTemplate: '<div ng-click="col.sort()" ng-class="{ ngSorted: !noSortVisible }">'+
+                              '<span class="ngHeaderText">{{col.displayName}}</span>'+
+                              '<div class="ngSortButtonDown" ng-show="col.showSortButtonDown()"></div>'+
+                              '<div class="ngSortButtonUp" ng-show="col.showSortButtonUp()"></div>'+
+                            '</div>'+
+                            '<div class="ngHeaderGrip" ng-show="allowResize" ng-mouseDown="gripOnMouseDown()"></div>'+
+                            '<div ng-show="_filterVisible">'+
+                              '<input type="text" ng-model="col.filter" style="width: 80%" tabindex="1" />'+
+                            '</div>' },
                      { field: 'lastName', displayName: 'Last Name', width: 80 },
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' ]
  };
