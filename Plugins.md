@@ -14,7 +14,7 @@ myPlugin = function(){
 ```
 To register a plugin you need to pass it to the ng-grid directive as part of the options object:
 ```javascript
-function bodyController($scope) {
+function userController($scope) {
     var self = this;
     self.myPlugin = function(){
         var pSelf = this;
