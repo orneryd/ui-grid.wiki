@@ -19,7 +19,7 @@ If you have a custom sorting algorithm you can specify that in a column definiti
     };
     $scope.gridOptions = { data : myData,
                            columnDefs: [{ field: 'firstName', displayName: 'First Name', width: "*"},
-                                    { field: 'lastName', displayName: 'Last Name', width: "*": sortFn: myAwesomeSortFn},
-                                    { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width "**"}]
+                                        { field: 'lastName', displayName: 'Last Name', width: "*": sortFn: myAwesomeSortFn },
+                                        { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width "**"}]
     };
 ```
