@@ -1,23 +1,20 @@
 __Column Definition Options__
 ***
-columnDefinitions are done in json notation:
-```javascript
-columnOneDefinition = {
-    width: 60,
-    minWidth: 50,
-    maxWidth: 9000,
-    field: "foo",
-    displayName: "Pretty Foo",
-    sortable: true,
-    resizable: true,
-    filterable: true,
-    sortFn: function(a,b){return a > b}, (see [Sorting and Filtering](https://github.com/Crash8308/ng-grid/wiki/Sorting-and-Filtering))
-    cellTemplate: (see [Templating](https://github.com/Crash8308/ng-grid/wiki/Templating)),
-    cellClass: "userDefinedCSSClass",
-    headerClass: "userDefinedCSSClass",
-    headerCellTemplate: (see [Templating](https://github.com/Crash8308/ng-grid/wiki/Templating))
-}
-```
+Options:
+* ```width: 60```
+* ```minWidth: 50```
+* ```maxWidth: 9000```
+* ```field: "foo"```
+* ```displayName: "Pretty Foo"```
+* ```sortable: true```
+* ```resizable: true```
+* ```filterable: true```
+* ```sortFn: function(a,b){return a > b}``` (see [Sorting and Filtering](https://github.com/Crash8308/ng-grid/wiki/Sorting-and-Filtering))
+* ```cellTemplate: ""```(see [Templating](https://github.com/Crash8308/ng-grid/wiki/Templating))
+* ```cellClass: "userDefinedCSSClass"```
+* ```headerClass: "userDefinedCSSClass"```
+* ```headerCellTemplate: ""``` (see [Templating](https://github.com/Crash8308/ng-grid/wiki/Templating))
+
 An example of defining the columns of a grid looks like:
 
 ```html
