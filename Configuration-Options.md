@@ -23,6 +23,7 @@ defaults = {
         tabIndex: -1, // set the tab index of the grid. 
         disableTextSelection: false, // disables text selection in the grid.
         enableColumnResize: true, // FUTURE - enable the ability to resize columns.
+        enableSorting: true,
         beforeSelectionChange: function () {}, // callback if you want to inspect something before selection
         afterSelectionChange: function () {} // callback if you want to validate something after selection.
         rowTemplate: undefined, // Define a row Template to customize output
