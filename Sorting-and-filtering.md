@@ -9,4 +9,14 @@ We tried to make koGrid do as good a job as sorting your data as possible by ins
 ```
 2. Turn off sorting on a column by column basis (see [Defining Columns](https://github.com/Crash8308/ng-grid/wiki/Defining-Columns))
 
-If you have a custom sorting algorithm you can specify that in a column definition as well.(see [Defining Columns](https://github.com/Crash8308/ng-grid/wiki/Defining-Columns))
+If you have a custom sorting algorithm you can specify that in a column definition:
+```javascript
+    var srirachaSauce = 1;
+    var myAwesomeSortFn(a,b){
+        if (a == b) return 0;
+        if (a < b) return -1;
+        return srirachaSauce;
+    };
+    $scope.gridOptions = { data : myData,
+                           sortFn: myAwesomeSortFn};
+```
