@@ -8,9 +8,8 @@ defaults = {
         filterRowHeight: 30,
         footerVisible: true, // showing the footer is enabled by default
         canSelectRows: true, // enable selections
-        autogenerateColumns: true,
         data: [], // the data you want to display
-        columnDefs: [], // defitions of columns, not required if auto-generating.
+        columnDefs: undefined, // defitions of columns as an array [], if not defines columns are auto-generated.
         selectedItems: [], // array, if multi turned off will have only one item in array
         //displaySelectionCheckbox: true, //toggles whether row selection check boxes appear
         //selectWithCheckboxOnly: false,
@@ -28,6 +27,7 @@ defaults = {
         afterSelectionChange: function () {} // callback if you want to validate something after selection.
         rowTemplate: undefined, // Define a row Template to customize output
         headerRowTemplate: undefined // define a header row template for further customization.
+        plugins: [] // array of plugin functions to register.
 }
 ```
 Most of the options are pretty self explanatory.
