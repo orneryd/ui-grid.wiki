@@ -23,7 +23,7 @@ defaults = {
         disableTextSelection: false, // disables text selection in the grid.
         enableColumnResize: true, // FUTURE - enable the ability to resize columns.
         enableSorting: true,
-        beforeSelectionChange: function () {}, // callback if you want to inspect something before selection
+        beforeSelectionChange: function () { return true; }, // callback if you want to inspect something before selection, return false if you want to cancel the selection. return true otherwise.
         afterSelectionChange: function () {} // callback if you want to validate something after selection.
         rowTemplate: undefined, // Define a row Template to customize output
         headerRowTemplate: undefined // define a header row template for further customization.
