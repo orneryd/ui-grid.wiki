@@ -21,7 +21,7 @@ An example of defining the columns of a grid looks like:
 $scope.gridOptions = { data: myDataSource, 
                        columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90 },
                                     { field: 'lastName', displayName: 'Last Name', width: 80 },
-                                    { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' ]
+                                    { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' }]
 ```
 Width can also be defined in percentages (20%, 30%) or in weighted *s (much like WPF/Silverlight)
 example:
