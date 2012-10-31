@@ -5,6 +5,8 @@ Example of a plugin as a function:
 ```javascript
 myFuncPlugin = function(){
     var self = this;
+    self.someVar1: "Hello",
+    self.someVar2: "World",
     //@new child scope of the Grid scope for you to create watches or whatever you want.
     //@gridInstance = instance of the grid object where the plugin is initialized.
     self.init = function(childScope, gridInstance){
@@ -16,8 +18,8 @@ var pluginInstance = new myPlugin();
 Or you can use a json notation:
 ```javascript
 myJsonPlugin = {
-    someVar1: "Hello",
-    someVar2: "Foo",
+    someVar1: "Foo",
+    someVar2: "Bar",
     //@new child scope of the Grid scope for you to create watches or whatever you want.
     //@gridInstance = instance of the grid object where the plugin is initialized.
     init: function(childScope, gridInstance){
