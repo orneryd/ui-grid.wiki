@@ -11,9 +11,8 @@ defaults = {
         data: [], // the data you want to display
         columnDefs: undefined, // defitions of columns as an array [], if not defines columns are auto-generated.
         selectedItems: [], // array, if multi turned off will have only one item in array
-        //displaySelectionCheckbox: true, //toggles whether row selection check boxes appear
-        //selectWithCheckboxOnly: false,
-        //displayRowIndex: true, //shows the rowIndex cell at the far left of each row
+        displaySelectionCheckbox: true, //toggles whether row selection check boxes appear
+        selectWithCheckboxOnly: false, // set to true if you only want to be able to select with the checkbox
         useExternalFiltering: false,
         useExternalSorting: false,
         filterInfo: undefined, // holds filter information (fields, and filtering strings)
