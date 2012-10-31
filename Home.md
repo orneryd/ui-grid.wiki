@@ -12,6 +12,7 @@ Check these out:
 * [Templating your Rows and Cells](https://github.com/Crash8308/ng-grid/wiki/Templating)
 * [Column Sorting and Filtering](https://github.com/Crash8308/ng-grid/wiki/Sorting-and-Filtering)
 * [Plugins](https://github.com/Crash8308/ng-grid/wiki/Plugins)
+
 ***
 #### Examples ####
 Check out the [Examples](https://github.com/Crash8308/ng-grid/wiki/Examples)
