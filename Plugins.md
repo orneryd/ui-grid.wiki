@@ -1,9 +1,9 @@
 __Creating Plugins__
 ***
 
-Example of a plugin:
+Example of a plugin as a function:
 ```javascript
-myPlugin = function(){
+myFuncPlugin = function(){
     var self = this;
     //@new child scope of the Grid scope for you to create watches or whatever you want.
     //@gridInstance = instance of the grid object where the plugin is initialized.
@@ -11,23 +11,35 @@ myPlugin = function(){
     //initialize plugin vars and functions here.
     };
 };
+var pluginInstance = new myPlugin();
 ```
+Or you can use a json notation:
+```javascript
+myJsonPlugin = {
+    someVar1: "Hello",
+    someVar2: "Foo",
+    //@new child scope of the Grid scope for you to create watches or whatever you want.
+    //@gridInstance = instance of the grid object where the plugin is initialized.
+    init: function(childScope, gridInstance){
+        //initialize plugin vars and functions here.
+    }
+};
+```
+
+__Registering plugins__
+***
 To register a plugin you need to pass it to the ng-grid directive as part of the options object:
 ```javascript
 function userController($scope) {
     var self = this;
-    self.myPlugin = function(){
-        var pSelf = this;
-        pSelf.init = function(gridChildScope, gridInstance){
-            //do some init work here
-        }
-    }
+    self.pluginOne = new myFuncPlugin();
+    self.pluginTwo = myJsonPlugin;
     self.myData = [{name: "Moroni", age: 50},
                      {name: "Tiancum", age: 43},
                      {name: "Jacob", age: 27},
                      {name: "Nephi", age: 29},
                      {name: "Enos", age: 34}];
     $scope.gridOptions = { data : self.myData,
-                           plugins: [ self.myPlugin ]};
+                           plugins: [ self.pluginOne, self.pluginTwo ]};
 }
 ```
