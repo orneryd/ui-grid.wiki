@@ -15,7 +15,6 @@ defaults = {
         useExternalSorting: false,
         sortInfo: undefined, // similar to filterInfo
         multiSelect: true, // set this to false if you only want one item selected at a time
-        lastClickedRow: undefined, // keep track of the last clicked row
         tabIndex: -1, // set the tab index of the grid. 
         disableTextSelection: false, // disables text selection in the grid.
         enableSorting: true,
