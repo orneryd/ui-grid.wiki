@@ -18,7 +18,7 @@ defaults = {
     tabIndex: -1, // set the tab index of the grid. 
     disableTextSelection: false, // disables text selection in the grid.
     enableSorting: true,
-    beforeSelectionChange: function () { return true; }, // callback if you want to inspect something before selection, return false if you want to cancel the selection. return true otherwise.
+    beforeSelectionChange: function (rowItem) { return true; }, // callback if you want to inspect something before selection, return false if you want to cancel the selection. return true otherwise.
     afterSelectionChange: function () {} // callback if you want to validate something after selection.
     rowTemplate: undefined, // Define a row Template to customize output
     headerRowTemplate: undefined // define a header row template for further customization.
