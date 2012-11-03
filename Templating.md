@@ -45,17 +45,17 @@ Default Cell Template:
 ```
 Example:
 ```javascript
-    $scope.gridOptions = {
-        data: self.myData,
-        columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90, 
-        headerCellTemplate: '<div>' +
+    var myHeaderCellTemplate = '<div>' +
                               '<div ng-click="col.sort()" ng-class="{ ngSorted: !noSortVisible }">'+
                                 '<span class="ngHeaderText">{{col.displayName}}</span>'+
                                 '<div class="ngSortButtonDown" ng-show="col.showSortButtonDown()"></div>'+
                                 '<div class="ngSortButtonUp" ng-show="col.showSortButtonUp()"></div>'+
                               '</div>'+
                               '<div ng-show="col.allowResize" class="ngHeaderGrip" ng-click="col.gripClick($event)" ng-mousedown="col.gripOnMouseDown($event)"></div>' + 
-                            '</div>' },
+                            '</div>';
+    $scope.gridOptions = {
+        data: self.myData,
+        columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90, headerCellTemplate: myHeaderCellTemplate },
                      { field: 'lastName', displayName: 'Last Name', width: 80 },
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' ]
  };
