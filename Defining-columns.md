@@ -7,6 +7,7 @@ Customizable options with default values:
 * ```field: "foo"```
 * ```displayName: "Pretty Foo"```
 * ```sortable: true```
+* ```resizable: true```
 * ```sortFn: function(a,b){return a > b}``` (see [Sorting and Filtering](https://github.com/Crash8308/ng-grid/wiki/Sorting-and-Filtering))
 * ```cellTemplate: ""```(see [Templating](https://github.com/Crash8308/ng-grid/wiki/Templating))
 * ```cellClass: "userDefinedCSSClass"```
@@ -25,7 +26,7 @@ Width can also be defined in percentages (20%, 30%) or in weighted *s (much like
 example:
 ```javascript
 $scope.gridOptions = { data: myDataSource, 
-                       columnDefs: [{ field: 'firstName', displayName: 'First Name', width: "*"},
+                       columnDefs: [{ field: 'firstName', displayName: 'First Name', width: "*" resizable: false},
                                     { field: 'lastName', displayName: 'Last Name', width: "*" },
                                     { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width "**"}]
 ```
