@@ -12,7 +12,7 @@ Example:
         rowTemplate: '<div ng-repeat="col in columns" style="height:{{rowHeight}}; width: {{col.width}}px" class="ngCell {{columnClass($index)}} {{col.cellClass}}" ng-cell></div>'
  };
 ```
-That way you can add styling
+That way you can add some styling!
 
 __Cell Templates__
 ***
@@ -34,14 +34,13 @@ __Header Cell Templates__
 ***
 Default Cell Template:
 ```html
-<div ng-click="col.sort()" ng-class="{ ngSorted : !noSortVisible }">
-    <span class="ngHeaderText">{{col.displayName}}</span>
-    <div class="ngSortButtonDown" ng-show="col.showSortButtonDown()"></div>
-    <div class="ngSortButtonUp" ng-show="col.showSortButtonUp()"></div>
-</div>
-<div class="ngHeaderGrip" ng-show="allowResize" ng-mouseDown="gripOnMouseDown()"></div>
-<div ng-show="_filterVisible">
-    <input type="text" ng-model="col.filter" style="width: 80%" tabindex="1" />
+<div>    
+    <div ng-click="col.sort()" ng-class="{ ngSorted : !noSortVisible }">
+        <span class="ngHeaderText">{{col.displayName}}</span>
+        <div class="ngSortButtonDown" ng-show="col.showSortButtonDown()"></div>
+        <div class="ngSortButtonUp" ng-show="col.showSortButtonUp()"></div>
+    </div>
+    <div ng-show="col.allowResize" class="ngHeaderGrip" ng-click="col.gripClick($event)" ng-mousedown="col.gripOnMouseDown($event)"></div>
 </div>
 ```
 Example:
