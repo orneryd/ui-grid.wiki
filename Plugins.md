@@ -27,7 +27,7 @@ myJsonPlugin = {
     }
 };
 ```
-Example of column reordering plugin is [here](https://github.com/timothyswt/ng-grid/blob/master/plugins/ng-grid-reorderable.js)
+An example of a column reordering plugin can be found [here](https://github.com/timothyswt/ng-grid/blob/master/plugins/ng-grid-reorderable.js)
 
 __Registering plugins__
 ***
