@@ -7,7 +7,7 @@ We tried to make ng-grid do as good a job as sorting your data as possible by in
     $scope.gridOptions = { data : myData,
                            enableSorting: false};
 ```
-2. Turn off sorting on a column by column basis (see [Defining Columns](https://github.com/Crash8308/ng-grid/wiki/Defining-Columns))
+2. Turn off sorting on a column by column basis (see [Defining Columns](https://github.com/timothyswt/ng-grid/wiki/Defining-Columns))
 
 If you have a custom sorting algorithm you can specify that in a column definition:
 ```javascript
