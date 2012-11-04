@@ -8,11 +8,11 @@ Customizable options with default values:
 * ```displayName: "Pretty Foo"```
 * ```sortable: true```
 * ```resizable: true```
-* ```sortFn: function(a,b){return a > b}``` (see [Sorting and Filtering](https://github.com/Crash8308/ng-grid/wiki/Sorting-and-Filtering))
-* ```cellTemplate: ""```(see [Templating](https://github.com/Crash8308/ng-grid/wiki/Templating))
+* ```sortFn: function(a,b){return a > b}``` (see [Sorting and Filtering](https://github.com/timothyswt/ng-grid/wiki/Sorting-and-Filtering))
+* ```cellTemplate: ""```(see [Templating](https://github.com/timothyswt/ng-grid/wiki/Templating))
 * ```cellClass: "userDefinedCSSClass"```
 * ```headerClass: "userDefinedCSSClass"```
-* ```headerCellTemplate: ""``` (see [Templating](https://github.com/Crash8308/ng-grid/wiki/Templating))
+* ```headerCellTemplate: ""``` (see [Templating](https://github.com/timothyswt/ng-grid/wiki/Templating))
 
 An example of defining the columns of a grid looks like:
 
