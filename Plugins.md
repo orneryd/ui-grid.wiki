@@ -27,7 +27,7 @@ myJsonPlugin = {
     }
 };
 ```
-
+Example of column reordering plugin is [here](https://github.com/timothyswt/ng-grid/blob/master/plugins/ng-grid-reorderable.js)
 __Registering plugins__
 ***
 To register a plugin you need to pass it to the ng-grid directive as part of the options object:
