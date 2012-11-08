@@ -8,6 +8,7 @@ defaults = {
     footerVisible: true, // showing the footer is enabled by default
     canSelectRows: true, // enable selections
     data: [], // the data you want to display
+    watchDataItems = false, // DANGER: setting this to true will aloow the grid to update individual elements as they change. In large datasets this adversely affects performance. It is disabled by default.
     columnDefs: undefined, // defitions of columns as an array [], if not defines columns are auto-generated.
     selectedItems: [], // array, if multi turned off will have only one item in array
     displaySelectionCheckbox: true, //toggles whether row selection check boxes appear
