@@ -23,7 +23,8 @@ defaults = {
     afterSelectionChange: function () {} // callback if you want to validate something after selection.
     rowTemplate: undefined, // Define a row Template to customize output
     headerRowTemplate: undefined // define a header row template for further customization.
-    plugins: [] // array of plugin functions to register.
+    plugins: [] // array of plugin functions to register.ke
+    keepLastSelected: true // prevent unselections when multi is disabled.
 }
 ```
 Most of the options are pretty self explanatory.
