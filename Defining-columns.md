@@ -13,7 +13,7 @@ Customizable options with default values:
 * ```cellClass: "userDefinedCSSClass"```
 * ```headerClass: "userDefinedCSSClass"```
 * ```headerCellTemplate: ""``` (see [Templating](https://github.com/timothyswt/ng-grid/wiki/Templating))
-
+* ```aggLabelFilter``` string name for filter to use on the aggregate label ('currency', 'date', etc..) will display the raw value of the field if not set.
 An example of defining the columns of a grid looks like:
 
 ```javascript
@@ -37,7 +37,8 @@ The widths are calculated in the following order:
 * Pre-defined width (`widh: 50`)
 * Asterisks (`width: "**"`) Rounded down
 * Percentages (`width: "33%"`) Rounded down
-* Auto-width based on data length
+* Auto-width based on represented data length
+
 Special note on percentages:
 
 you can go over 100% of grid width, this is intended. If you have a grid 1000px wide with 4 columns, You can specify each column to be 50% width. This will result in each column being 500px wide and the Viewport overflowing as intended.
