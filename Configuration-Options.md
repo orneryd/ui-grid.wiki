@@ -25,6 +25,11 @@ defaults = {
     headerRowTemplate: undefined // define a header row template for further customization.
     plugins: [] // array of plugin functions to register.ke
     keepLastSelected: true // prevent unselections when multi is disabled.
+    jqueryUITheme: false, // enable the jqueryUIThemes
+    jqueryUIDraggable: false, // Enables non-HTML5 compliant drag and drop using the jquery UI reaggable/droppable plugin. requires jqueryUI to work if enabled.
+    groups: [], // initial fields to group data by. array of strings. field names, not displayName.
+    showGroupPanel: false, // whether or not to display the dropzone for grouping columns on the fly
+    enableRowReordering: false // enable row reordering.
 }
 ```
 Most of the options are pretty self explanatory.
