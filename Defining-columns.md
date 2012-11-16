@@ -13,7 +13,8 @@ Customizable options with default values:
 * ```cellClass: "userDefinedCSSClass"```
 * ```headerClass: "userDefinedCSSClass"```
 * ```headerCellTemplate: ""``` (see [Templating](https://github.com/timothyswt/ng-grid/wiki/Templating))
-* ```aggLabelFilter``` string name for filter to use on the aggregate label ('currency', 'date', etc..) will display the raw value of the field if not set.
+* ```cellFilter``` string name for filter to use on the cell ('currency', 'date', etc..)
+* ```aggLabelFilter``` string name for filter to use on the aggregate label ('currency', 'date', etc..) defaults to cellFilter if not set.
 
 An example of defining the columns of a grid looks like:
 
