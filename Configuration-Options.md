@@ -30,6 +30,7 @@ defaults = {
     groups: [], // initial fields to group data by. array of strings. field names, not displayName.
     showGroupPanel: false, // whether or not to display the dropzone for grouping columns on the fly
     enableRowReordering: false // enable row reordering.
+    showColumnMenu: true, // enables display of the menu to choose which columns to display.
 }
 ```
 Most of the options are pretty self explanatory.
