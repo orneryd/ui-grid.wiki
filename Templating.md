@@ -18,7 +18,7 @@ __Cell Templates__
 ***
 Default Cell Template:
 ```html
-<div>{{row.entity[col.field]}}</div>
+<div class="ngCellText colt{{$index}}">{{row.getProperty(col.field)}}</div>
 ```
 Example:
 ```javascript
