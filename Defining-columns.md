@@ -4,7 +4,7 @@ Customizable options with default values:
 * ```width: 60```
 * ```minWidth: 50```
 * ```maxWidth: 9000```
-* ```field: "foo"```
+* ```field: "foo"``` Can also be a property path on your data model. "foo.bar.myField", "Name.First", etc..
 * ```displayName: "Pretty Foo"```
 * ```sortable: true```
 * ```resizable: true```
