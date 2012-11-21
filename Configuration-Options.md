@@ -31,6 +31,19 @@ defaults = {
     showGroupPanel: false, // whether or not to display the dropzone for grouping columns on the fly
     enableRowReordering: false // enable row reordering.
     showColumnMenu: true, // enables display of the menu to choose which columns to display.
+    showFilter: true, // enables display of the filterbox in the column menu.
+    filterOptions: {
+        filterText: "", // the actual filter text so you can use external filtering
+        useExternalFilter: false, // bypass internal filtering for instance, server side-searching/paging
+    },
+    //Paging 
+    enablePaging: false, // enables the paging feature
+    pagingOptions: {
+        pageSizes: [250, 500, 1000], //page Sizes
+        pageSize: 250, //Size of Paging data
+        totalServerItems: 0, //of how many items are on the server (for paging)
+        currentPage: 1, //of what page they are currently on
+    },
 }
 ```
 Most of the options are pretty self explanatory.
