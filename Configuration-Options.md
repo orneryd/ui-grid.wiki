@@ -33,7 +33,7 @@ defaults = {
     showColumnMenu: true, // enables display of the menu to choose which columns to display.
     showFilter: true, // enables display of the filterbox in the column menu.
     filterOptions: {
-        filterText: "", // the actual filter text so you can use external filtering
+        filterText: "", // the actual filter text so you can use external filtering while using the builting search box.
         useExternalFilter: false, // bypass internal filtering for instance, server side-searching/paging
     },
     //Paging 
