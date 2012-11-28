@@ -18,6 +18,8 @@ defaults = {
     multiSelect: true, // set this to false if you only want one item selected at a time
     tabIndex: -1, // set the tab index of the grid. 
     disableTextSelection: false, // disables text selection in the grid.
+    enableColumnResize: true, // enable or disable resizing of columns
+    maintainColumnRatios: undefined, // defaults to true when using *'s or undefined widths. can be ovverriden by setting to false.
     enableSorting: true,
     beforeSelectionChange: function (rowItem) { return true; }, // callback if you want to inspect something before selection, return false if you want to cancel the selection. return true otherwise.
     afterSelectionChange: function () {} // callback if you want to validate something after selection.
