@@ -19,4 +19,4 @@ Check out the [Examples](http://angular-ui.github.com/ng-grid/examples/)
 
 ***
 #### Interested in Contributing or Building ng-grid yourself? ####
-Check out [Contributing to ng-grid](https://github.com/timothyswt/ng-grid/wiki/Contributing-to-ng-grid)
+Check out [Contributing to ng-grid](https://github.com/angular-ui/ng-grid/wiki/Contributing-to-ng-grid)
