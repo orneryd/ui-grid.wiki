@@ -24,7 +24,7 @@ $scope.gridOptions = { data: myDataSource,
                                     { field: 'lastName', displayName: 'Last Name', width: 80 },
                                     { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' }]
 ```
-Width can also be defined in percentages (20%, 30%), in weighted *s, or "auto" (which sizes the column based on data length) (much like WPF/Silverlight)
+Width can also be defined in percentages (20%, 30%), in weighted *s, or "auto" (which sizes the column based on data length) (much like WPF/Silverlight)/ note: "auto" only works in single page apps currently because the re-size happens on "document.ready". Still working on improving that.
 example:
 ```javascript
 $scope.gridOptions = { data: myDataSource, 
