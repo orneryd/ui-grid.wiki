@@ -44,3 +44,16 @@ The widths are calculated in the following order:
 Special note on percentages:
 
 you can go over 100% of grid width, this is intended. If you have a grid 1000px wide with 4 columns, You can specify each column to be 50% width. This will result in each column being 500px wide and the Viewport overflowing as intended.
+***
+You can also pass the string name of the scope object that contains the column definitions like this:
+```javascript
+    $scope.myDefs = [{ field: 'name', displayName: 'Very Long Name Title', sortable: false, headerClass: 'foo' },
+        { field: 'allowance', aggLabelFilter: 'currency', cellTemplate: 'partials/cellTemplate.html' },
+        { field: 'birthday', cellFilter: 'date', resizable: false },
+        { field: 'paid', cellFilter: 'checkmark' }];
+    $scope.gridOptions = {
+        data: 'myData',
+        columnDefs: 'myDefs'
+    };
+```
+That allows you to posh/pop/splice/reassign column definitions and the changes will be reflected in the grid.
