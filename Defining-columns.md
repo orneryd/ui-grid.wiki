@@ -47,10 +47,10 @@ you can go over 100% of grid width, this is intended. If you have a grid 1000px 
 ***
 You can also pass the string name of the scope object that contains the column definitions like this:
 ```javascript
-    $scope.myDefs = [{ field: 'name', displayName: 'Very Long Name Title', sortable: false, headerClass: 'foo' },
-        { field: 'allowance', aggLabelFilter: 'currency', cellTemplate: 'partials/cellTemplate.html' },
-        { field: 'birthday', cellFilter: 'date', resizable: false },
-        { field: 'paid', cellFilter: 'checkmark' }];
+    $scope.myDefs = [{ field: 'firstName', displayName: 'First Name', width: "*" resizable: false},
+                                    { field: 'lastName', displayName: 'First Name', width: "20%" },
+                                    { field: 'address', displayName: 'Last Name', width: "auto" },
+                                    { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width "**"}];
     $scope.gridOptions = {
         data: 'myData',
         columnDefs: 'myDefs'
