@@ -1,5 +1,15 @@
 ng-grid emits events up the scope to anyone who decides to listen to them:
 
+When the grid data source is changed this event is fired letting you know that data was successfully modified.
+```javascript
+$scope.$emit('ngGridEventData', newData);
+```
+
+When the filter is changed this event is fired.
+```javascript
+$scope.$emit('ngGridEventFilter', newFilterText);
+```
+
 When new rows are rendered in the grid: (scrolling fires this a lot)
 ```javascript
 $scope.$emit('ngGridEventRows', newRows);
