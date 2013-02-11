@@ -8,7 +8,7 @@ $scope.$emit('ngGridEventColumns', newColumns);
 
 When the grid data source is changed this event is fired letting you know that data was successfully modified.
 ```javascript
-$scope.$emit('ngGridEventData', newData);
+$scope.$emit('ngGridEventData', gridId);
 ```
 
 When the filter is changed this event is fired.
