@@ -29,7 +29,7 @@ Width can also be defined in percentages (20%, 30%), in weighted *s, or "auto" (
 example:
 ```javascript
 $scope.gridOptions = { data: myDataSource, 
-                       columnDefs: [{ field: 'firstName', displayName: 'First Name', width: "*" resizable: false},
+                       columnDefs: [{ field: 'firstName', displayName: 'First Name', width: "*", resizable: false},
                                     { field: 'lastName', displayName: 'First Name', width: "20%" },
                                     { field: 'address', displayName: 'Last Name', width: "auto" },
                                     { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width "**"}]
@@ -44,11 +44,11 @@ The widths are calculated in the following order:
 
 Special note on percentages:
 
-you can go over 100% of grid width, this is intended. If you have a grid 1000px wide with 4 columns, You can specify each column to be 50% width. This will result in each column being 500px wide and the Viewport overflowing as intended.
+You can go over 100% of grid width, this is intended. If you have a grid 1000px wide with 4 columns, You can specify each column to be 50% width. This will result in each column being 500px wide and the Viewport overflowing as intended.
 ***
-You can also pass the string name of the scope object that contains the column definitions like this:
+you can also pass the string name of the scope object that contains the column definitions like this:
 ```javascript
-    $scope.myDefs = [{ field: 'firstName', displayName: 'First Name', width: "*" resizable: false},
+    $scope.myDefs = [{ field: 'firstName', displayName: 'First Name', width: "*", resizable: false},
                      { field: 'lastName', displayName: 'First Name', width: "20%" },
                      { field: 'address', displayName: 'Last Name', width: "auto" },
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width "**"}];
