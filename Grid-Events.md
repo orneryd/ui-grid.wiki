@@ -1,7 +1,7 @@
 ng-grid emits events up the scope to anyone who decides to listen to them:
 
 
-When Columns are re-rderd you get an [] of all the columns in their current state.
+When Columns are re-orderd you get an [] of all the columns in their current state.
 ```javascript
 $scope.$emit('ngGridEventColumns', newColumns);
 ```
@@ -31,7 +31,7 @@ When the user has scrolled to the bottom of the grid this event fires. useful fo
 $scope.$emit('ngGridEventScroll');
 ```
 
-When sorting happens (see src/classes/column.js) this way you can detect wether or not the column is visible/ what direction it is sorted etc..
+When sorting happens (see src/classes/column.js) this way you can detect whether or not the column is visible/ what direction it is sorted etc..
 ```javascript
 $scope.$emit('ngGridEventSorted', SortedColumn);
 ```
