@@ -40,7 +40,7 @@ $scope.gridOptions = { data: myDataSource,
 If the div bound to the ng-grid is 400px wide then having 4 total *s would make each star worth 100px each. Column 1 would be 100px wide, Column 2: 100px, and Column 3: 200px. This is always rounded down. In the event that you have a grid 1000px wide with two columns and 3 total stars you would have 1 pixel remaining and each * worth 333 pixels
 
 The widths are calculated in the following order:
-* Pre-defined width (`widh: 50`)
+* Pre-defined width (`width: 50`)
 * Asterisks (`width: "**"`) Rounded down
 * Percentages (`width: "33%"`) Rounded down
 * Auto-width based on represented data length
@@ -52,8 +52,8 @@ You can go over 100% of grid width, this is intended. If you have a grid 1000px 
 you can also pass the string name of the scope object that contains the column definitions like this:
 ```javascript
     $scope.myDefs = [{ field: 'firstName', displayName: 'First Name', width: "*", resizable: false},
-                     { field: 'lastName', displayName: 'First Name', width: "20%" },
-                     { field: 'address', displayName: 'Last Name', width: "auto" },
+                     { field: 'lastName', displayName: 'Last Name', width: "20%" },
+                     { field: 'address', displayName: 'Address', width: "auto" },
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width "**"}];
     $scope.gridOptions = {
         data: 'myData',
