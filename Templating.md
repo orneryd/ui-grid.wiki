@@ -14,6 +14,11 @@ Example:
 ```
 That way you can add some styling!
 
+Default header template:
+```html
+<div ng-style="{ height: col.headerRowHeight }" ng-repeat="col in renderedColumns" ng-class="col.colIndex()" class="ngHeaderCell" ng-header-cell></div>
+```
+
 __Cell Templates__
 ***
 Default Cell Template:
