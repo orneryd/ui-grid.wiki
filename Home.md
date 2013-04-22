@@ -19,5 +19,9 @@ Check these out:
 Check out the [Examples](http://angular-ui.github.com/ng-grid/)
 
 ***
+#### Submitting Issues ####
+A forkable starter template for duplicating issues is available here in a plunker: http://plnkr.co/edit/6I7luM
+
+***
 #### Interested in Contributing or Building ng-grid yourself? ####
 Check out [Contributing to ng-grid](https://github.com/angular-ui/ng-grid/wiki/Contributing-to-ng-grid)
