@@ -14,8 +14,8 @@ _index.html_
     <script type="text/javascript" src="../ng-grid-1.0.0.debug.js"></script>
     <script type="text/javascript" src="main.js"></script>
 </head>
-<body ng-controller="bodyController">
-    <div ng-app="ngGrid"  ng-grid="gridOptions">
+<body ng-app="ngGrid" ng-controller="bodyController">
+    <div ng-grid="gridOptions">
     </div>
 </body>
 </html>
