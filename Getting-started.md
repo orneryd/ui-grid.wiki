@@ -10,8 +10,8 @@ _index.html_
 <head>
     <link rel="stylesheet" type="text/css" href="../ng-grid.css" /> 
     <script type="text/javascript" src="../lib/angular.js"></script>
-    <script type="text/javascript" src="../lib/jquery-1.8.2.min.js"></script>
-    <script type="text/javascript" src="../ng-grid-1.0.0.debug.js"></script>
+    <script type="text/javascript" src="../lib/jquery.min.js"></script>
+    <script type="text/javascript" src="../ng-grid.js"></script>
     <script type="text/javascript" src="main.js"></script>
 </head>
 <body ng-app="MyGridApp" ng-controller="bodyController">
