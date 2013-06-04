@@ -165,5 +165,9 @@
         
         //the threshold in rows to force virtualization on
         virtualizationThreshold: 50
+
+        //Enables or disables text highlighting in grid by adding the "unselectable" class (See CSS file)
+        enableHighlighting: false,
+
 ```
 Most of the options are pretty self explanatory.
