@@ -60,4 +60,4 @@ you can also pass the string name of the scope object that contains the column d
         columnDefs: 'myDefs'
     };
 ```
-That allows you to posh/pop/splice/reassign column definitions and the changes will be reflected in the grid.
+That allows you to push/pop/splice/reassign column definitions and the changes will be reflected in the grid.
