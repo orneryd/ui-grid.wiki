@@ -20,7 +20,7 @@
         checkboxCellTemplate: undefined,
         checkboxHeaderTemplate: undefined,
         
-        //definitions of columns as an array [], if not defines columns are auto-generated. See github wiki for more details.
+        //definitions of columns as an array [], if not defined columns are auto-generated. See github wiki for more details.
         columnDefs: undefined,
 
         //*Data being displayed in the grid. Each item in the array is mapped to a row being displayed.
