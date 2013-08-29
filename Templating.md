@@ -37,7 +37,7 @@ Example:
 
 __Header Cell Templates__
 ***
-Default Cell Template:
+Default Header Cell Template:
 ```html
 <div class="ngHeaderSortColumn {{col.headerClass}}" ng-style="{'cursor': col.cursor}" ng-class="{ 'ngSorted': !noSortVisible }">
     <div ng-click="col.sort($event)" ng-class="'colt' + col.index" class="ngHeaderText">{{col.displayName}}</div>
