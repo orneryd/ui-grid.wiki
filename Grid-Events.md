@@ -35,3 +35,25 @@ When sorting happens (see src/classes/column.js) this way you can detect whether
 ```javascript
 $scope.$emit('ngGridEventSorted', SortedColumn);
 ```
+
+## Edit Events
+### ngGridEventStartCellEdit
+When an editable cell gets focus, this event is broadcast by the ngCellHasFocus directive. Any custom edit templates should either implement ng-input directive which listens for this event or listen for this event from a custom directive and put the embedded editor in edit mode.
+```javascript
+     scope.$on('ngGridEventStartCellEdit', function () {
+                elm.focus();
+                elm.select();
+            });
+```
+
+### ngGridEventEndCellEdit
+When an editable cell has completed editing, this event should be emitted by the editor directive (ng-input by default).  ngCellHasFocus subscribes to this event and takes steps to stop editing the cell.
+
+Your controller or directive could also listen for this event to take any needed actions when a cell has finished editing.
+
+From an editor directive
+```javascript
+    angular.element(elm).bind('blur', function () {
+                scope.$emit('ngGridEventEndCellEdit');
+            });
+```
