@@ -54,7 +54,7 @@ you can also pass the string name of the scope object that contains the column d
     $scope.myDefs = [{ field: 'firstName', displayName: 'First Name', width: "*", resizable: false},
                      { field: 'lastName', displayName: 'Last Name', width: "20%" },
                      { field: 'address', displayName: 'Address', width: "auto" },
-                     { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width "**"}];
+                     { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width: "**"}];
     $scope.gridOptions = {
         data: 'myData',
         columnDefs: 'myDefs'
