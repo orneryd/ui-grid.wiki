@@ -35,7 +35,7 @@ $scope.gridOptions = { data: myDataSource,
                        columnDefs: [{ field: 'firstName', displayName: 'First Name', width: "*", resizable: false},
                                     { field: 'lastName', displayName: 'First Name', width: "20%" },
                                     { field: 'address', displayName: 'Last Name', width: "auto" },
-                                    { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width "**"}]
+                                    { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width: "**"}]
 ```
 If the div bound to the ng-grid is 400px wide then having 4 total *s would make each star worth 100px each. Column 1 would be 100px wide, Column 2: 100px, and Column 3: 200px. This is always rounded down. In the event that you have a grid 1000px wide with two columns and 3 total stars you would have 1 pixel remaining and each * worth 333 pixels
 
