@@ -5,15 +5,15 @@ Example of a plugin as a function:
 ```javascript
 myFuncPlugin = function(){
     var self = this;
-    self.someVar1: "Hello",
-    self.someVar2: "World",
+    self.someVar1 = "Hello";
+    self.someVar2 = "World";
     //@new child scope of the Grid scope for you to create watches or whatever you want.
     //@gridInstance = instance of the grid object where the plugin is initialized.
     self.init = function(childScope, gridInstance){
-    //initialize plugin vars and functions here.
+        //initialize plugin vars and functions here.
     };
 };
-var pluginInstance = new myPlugin();
+var pluginInstance = new myFuncPlugin();
 ```
 Or you can use a json notation:
 ```javascript
