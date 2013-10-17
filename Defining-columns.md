@@ -9,6 +9,7 @@ Customizable options with default values:
 * ```displayName: "Pretty Foo"```
 * ```sortable: true```
 * ```resizable: true```
+* ```groupable: true``` allows the column to be grouped with drag and drop, but has no effect on gridOptions.groups
 * ```pinnable: true``` allows the column to be pinned when enablePinning is set to true
 * ```editableCellTemplate: true``` the template to use while editing
 * ```enableCellEdit: true``` allows the cell to use an edit template when focused (grid option enableCellSelection must be enabled)
