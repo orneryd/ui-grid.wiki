@@ -170,6 +170,6 @@
         enableHighlighting: false,
 
         //Function that fires once the grid has initialized
-        init
+        init: undefined
 ```
 Most of the options are pretty self explanatory.
