@@ -169,5 +169,7 @@
         //Enables or disables text highlighting in grid by adding the "unselectable" class (See CSS file)
         enableHighlighting: false
 
+        //Function that fires once the grid has initialized
+        init
 ```
 Most of the options are pretty self explanatory.
