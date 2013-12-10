@@ -167,7 +167,7 @@
         virtualizationThreshold: 50,
 
         //Enables or disables text highlighting in grid by adding the "unselectable" class (See CSS file)
-        enableHighlighting: false
+        enableHighlighting: false,
 
         //Function that fires once the grid has initialized
         init
