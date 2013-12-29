@@ -35,6 +35,14 @@ Example:
  };
 ```
 
+When editing a cell, the ng-cell-has-focus directive will broadcast a message named **ngGridEventStartCellEdit** to let all children know that you can now give yourself focus. When the editable cell template is done with editing (usually on a blur event) you need to emit **ngGridEventEndCellEdit** to let ng-cell-has-focus know that you are done editing and it will then show the non-editable cell template. The reasoning for this is (good quote): "Now I can wrap my input elements in divs/spans, whatever and control exactly what element's blur triggers the end edit" - @swalters. 
+
+An example (used for ng-input directive):
+```
+scope.$on( 'ngGridEventStartCellEdit', function () { elm.focus(); } );
+angular.element( elm ).bind( 'blur', function () { scope.$emit( 'ngGridEventEndCellEdit' ); } );
+```
+
 __Header Cell Templates__
 ***
 Default Header Cell Template:
