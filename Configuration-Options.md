@@ -32,6 +32,11 @@
 
         //Enables cell editing.
         enableCellEdit: false,
+
+        /* Controls when to use the edit template on a per-row basis using an angular expression
+          (enableCellEdit must also be true for editing).
+           This option can be overridden in a column definition. */
+        cellEditableCondition: 'true',
 		
         //Enables cell selection.
         enableCellSelection: false,
