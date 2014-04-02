@@ -13,6 +13,7 @@ Customizable options with default values:
 * ```pinnable: true``` allows the column to be pinned when enablePinning is set to true
 * ```editableCellTemplate: true``` the template to use while editing
 * ```enableCellEdit: true``` allows the cell to use an edit template when focused (grid option enableCellSelection must be enabled)
+* ```cellEditableCondition: 'true'``` controls when to use the edit template on per-row basis using an angular expression (enableCellEdit must also be true for editing)
 * ```sortFn: function(a,b){return a > b}``` (see [Sorting and Filtering](https://github.com/timothyswt/ng-grid/wiki/Sorting-and-Filtering))
 * ```cellTemplate: ""```(see [Templating](https://github.com/timothyswt/ng-grid/wiki/Templating))
 * ```cellClass: "userDefinedCSSClass"```
