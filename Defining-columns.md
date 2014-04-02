@@ -63,3 +63,18 @@ you can also pass the string name of the scope object that contains the column d
     };
 ```
 That allows you to push/pop/splice/reassign column definitions and the changes will be reflected in the grid.
+***
+If you need to control the editability of a column on a per-row level, you can specify an angular expression via ```cellEditableCondition``` to restrict the editability of a cell (non-editable cells will never become editable as a result of specifying ```cellEditableCondition```). For example, in the snippet
+```javascript
+$scope.gridOptions = { data: myDataSource,
+ enableCellSelection: true,
+ enableCellEditOnFocus: true,
+ cellEditableCondition: 'row.entity.editable',
+ columnDefs: [
+ { field: 'firstName', displayName: 'First Name', width: "*", resizable: false, enableCellEdit: false},
+ { field: 'lastName', displayName: 'First Name', width: "20%"},
+ { field: 'address', displayName: 'Last Name', width: "auto" , 
+   cellEditableCondition: 'row.entity.editable && !row.entity.isAddressDefined()'},
+ { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width: "**"}]};
+```
+```firstName``` is not editable (because ```enableCellEdit``` is false), ```lastName``` and ```age``` are editable when ```row.editable``` is true, ```address``` is editable when the complicated ```cellEditableCondition``` in its column definition is true.
