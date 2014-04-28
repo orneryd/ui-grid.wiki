@@ -119,7 +119,7 @@
             currentPage: 1
         },
         
-        //Array of plugin functions to register in ng-grid
+        //Pins the selection checkbox column
         pinSelectionCheckbox: false,
 
         //Array of plugin functions to register in ng-grid
