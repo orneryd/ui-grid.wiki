@@ -19,6 +19,20 @@ Default header template:
 <div ng-style="{ height: col.headerRowHeight }" ng-repeat="col in renderedColumns" ng-class="col.colIndex()" class="ngHeaderCell" ng-header-cell></div>
 ```
 
+***
+Double Click on Row Template:
+
+Example:
+```javascript
+    $scope.gridOptions = {
+        data: self.myData,
+        rowTemplate: '<div ng-dblclick="onDblClickRow(row)" ng-style="{ \’cursor\’: row.cursor }" ng-repeat="col in renderedColumns" ng-class="col.colIndex()" class="ngCell {{col.cellClass}}"><div class="ngVerticalBar" ng-style="{height: rowHeight}" ng-class="{ ngVerticalBarVisible: !$last }">&nbsp;</div><div ng-cell></div></div>'
+ };
+
+    $scope.onDblClickRow = function(rowItem) {
+        // do something here with rowItem.rowIndex
+    };
+```
 __Cell Templates__
 ***
 Default Cell Template:
