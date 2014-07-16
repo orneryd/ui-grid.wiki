@@ -156,7 +156,7 @@
         
         /*Define a sortInfo object to specify a default sorting state. 
         You can also observe this variable to utilize server-side sorting (see useExternalSorting).
-        Syntax is sortInfo: { fields: ['fieldName1', 'fieldName2'], directions: ['ASC'/'asc' || 'desc'/'DESC']}*/
+        Syntax is sortInfo: { fields: ['fieldName1', 'fieldName2'], directions: ['asc' || 'desc']}*/
         sortInfo: undefined,
 
         //Set the tab index of the Vieport.
