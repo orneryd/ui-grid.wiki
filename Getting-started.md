@@ -15,7 +15,7 @@ _index.html_
     <script type="text/javascript" src="main.js"></script>
 </head>
 <body ng-app="MyGridApp" ng-controller="bodyController">
-    <div ng-grid="gridOptions">
+    <div ui-grid="gridOptions">
     </div>
 </body>
 </html>
@@ -23,7 +23,7 @@ _index.html_
 _main.js:_
 ```javascript
 
-var app = angular.module('MyGridApp', ['ngGrid']);
+var app = angular.module('MyGridApp', ['ui.grid']);
 
 app.controller('bodyController', ['$scope', function($scope) {
     $scope.myData = [{name: "Moroni", age: 50},
