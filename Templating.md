@@ -65,7 +65,7 @@ Example ('number' style input for the age column):
         columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90 },
                      { field: 'lastName', displayName: 'Last Name', width: 80 },
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', 
-                       editableCellTemplate: '<input type="number" ng-class="'colt' + col.index" ng-input="COL_FIELD" ng-model="COL_FIELD" />' } ]
+                       editableCellTemplate: '<input type="number" ng-class="\'colt\' + col.index" ng-input="COL_FIELD" ng-model="COL_FIELD" />' } ]
  };
 ```
 
