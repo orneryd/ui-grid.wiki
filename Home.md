@@ -10,7 +10,7 @@ Check these out:
 * [Configuration Options](https://github.com/angular-ui/ng-grid/wiki/Configuration-Options)
 * [Defining Columns](https://github.com/angular-ui/ng-grid/wiki/Defining-columns)
 * [Templating your Rows and Cells](https://github.com/angular-ui/ng-grid/wiki/Templating)
-* [Column Sorting and Filtering](https://github.com/angular-ui/ng-grid/wiki/Sorting-and-filtering)
+* [Column Sorting](https://github.com/angular-ui/ng-grid/wiki/Sorting)
 * [Grid Events](https://github.com/angular-ui/ng-grid/wiki/Grid-Events)
 * [Plugins](https://github.com/angular-ui/ng-grid/wiki/Plugins)
 
