@@ -16,7 +16,7 @@ Check these out:
 
 ***
 #### Examples ####
-Check out the [Examples](http://angular-ui.github.com/ng-grid/)
+Check out the [Examples](http://angular-ui.github.io/ng-grid/#basic)
 
 ***
 #### Submitting Issues ####
