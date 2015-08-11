@@ -45,7 +45,7 @@ The widths are calculated in the following order:
 * Pre-defined width (`width: 50`)
 * Asterisks (`width: "**"`) Rounded down
 * Percentages (`width: "33%"`) Rounded down
-* Auto-width ('width: "*"') based on represented data length
+* Auto-width (`width: "*"`) based on represented data length
 
 Special note on percentages:
 
