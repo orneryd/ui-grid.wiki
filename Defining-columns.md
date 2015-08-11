@@ -30,13 +30,13 @@ $scope.gridOptions = { data: myDataSource,
                                     { field: 'lastName', displayName: 'Last Name', width: 80 },
                                     { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' }]
 ```
-Width can also be defined in percentages (20%, 30%), in weighted *s, or "auto" (which sizes the column based on data length) (much like WPF/Silverlight)/ note: "auto" only works in single page apps currently because the re-size happens on "document.ready". Still working on improving that.
+Width can also be defined in percentages (20%, 30%), in weighted *s, or "*" (which sizes the column based on data length) (much like WPF/Silverlight)/ note: "*" only works in single page apps currently because the re-size happens on "document.ready". Still working on improving that.
 example:
 ```javascript
 $scope.gridOptions = { data: myDataSource, 
                        columnDefs: [{ field: 'firstName', displayName: 'First Name', width: "*", resizable: false},
                                     { field: 'lastName', displayName: 'First Name', width: "20%" },
-                                    { field: 'address', displayName: 'Last Name', width: "auto" },
+                                    { field: 'address', displayName: 'Last Name', width: "*" },
                                     { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width: "**"}]
 ```
 If the div bound to the ng-grid is 400px wide then having 4 total *s would make each star worth 100px each. Column 1 would be 100px wide, Column 2: 100px, and Column 3: 200px. This is always rounded down. In the event that you have a grid 1000px wide with two columns and 3 total stars you would have 1 pixel remaining and each * worth 333 pixels
@@ -45,7 +45,7 @@ The widths are calculated in the following order:
 * Pre-defined width (`width: 50`)
 * Asterisks (`width: "**"`) Rounded down
 * Percentages (`width: "33%"`) Rounded down
-* Auto-width based on represented data length
+* Auto-width ('width: "*"') based on represented data length
 
 Special note on percentages:
 
@@ -55,7 +55,7 @@ you can also pass the string name of the scope object that contains the column d
 ```javascript
     $scope.myDefs = [{ field: 'firstName', displayName: 'First Name', width: "*", resizable: false},
                      { field: 'lastName', displayName: 'Last Name', width: "20%" },
-                     { field: 'address', displayName: 'Address', width: "auto" },
+                     { field: 'address', displayName: 'Address', width: "*" },
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width: "**"}];
     $scope.gridOptions = {
         data: 'myData',
@@ -73,7 +73,7 @@ $scope.gridOptions = { data: myDataSource,
  columnDefs: [
  { field: 'firstName', displayName: 'First Name', width: "*", resizable: false, enableCellEdit: false},
  { field: 'lastName', displayName: 'First Name', width: "20%"},
- { field: 'address', displayName: 'Last Name', width: "auto" , 
+ { field: 'address', displayName: 'Last Name', width: "*" , 
    cellEditableCondition: 'row.entity.editable && !row.entity.isAddressDefined()'},
  { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', width: "**"}]};
 ```
