@@ -1,7 +1,7 @@
 ui-grid is a datagrid similar to koGrid or slickGrid. It is a high-performant datagrid using virtualization for rendering rows and really shines when you have lots of rows. 
 _Dependencies:_
 * angular.js
-* jQuery
+* jQuery (Optionally)
 
 ## Basic Setup:
 _index.html_
