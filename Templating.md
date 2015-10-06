@@ -55,7 +55,7 @@ It is possible to make the cells editable, and you can even define your own temp
 
 Default Editable Cell Template:
 ```html
-<input ng-class="'colt' + col.index" ng-input="COL_FIELD" ng-model="COL_FIELD" />
+<div><form name="inputForm"><input type="INPUT_TYPE" ng-class="'colt' + col.uid" ui-grid-editor ng-model="MODEL_COL_FIELD"></form></div>
 ```
 Example ('number' style input for the age column):
 ```javascript
@@ -65,7 +65,7 @@ Example ('number' style input for the age column):
         columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90 },
                      { field: 'lastName', displayName: 'Last Name', width: 80 },
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader', 
-                       editableCellTemplate: '<input type="number" ng-class="\'colt\' + col.index" ng-input="COL_FIELD" ng-model="COL_FIELD" />' } ]
+                       editableCellTemplate: '<div><form name="inputForm"><input type="number" ng-class="\'colt\' + col.uid" ui-grid-editor ng-model="MODEL_COL_FIELD"></form></div>' } ]
  };
 ```
 
