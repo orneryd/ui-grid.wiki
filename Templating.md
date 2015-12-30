@@ -43,7 +43,7 @@ Example:
 ```javascript
     $scope.gridOptions = {
         data: self.myData,
-        columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90, cellTemplate: '<div>{{row.entity[col.field]}}</div>' },
+        columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90, cellTemplate: '<div class="ui-grid-cell-contents">{{row.entity[col.field]}}</div>' },
                      { field: 'lastName', displayName: 'Last Name', width: 80 },
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' } ]
  };
