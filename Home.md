@@ -1,8 +1,9 @@
 #Welcome to ng-grid!#
 
 #### Getting Started ####
-Old: Try the [Getting Started](https://github.com/angular-ui/ui-grid/wiki/Getting-started) Page
-New: Try the [Getting Started](http://ui-grid.info/docs/#/tutorial/101_intro) Page
+**Old**: Try the [Getting Started](https://github.com/angular-ui/ui-grid/wiki/Getting-started) Page
+
+**New**: Try the [Getting Started](http://ui-grid.info/docs/#/tutorial/101_intro) Page
 ***
 #### Advanced Features ####
 Check these out:
