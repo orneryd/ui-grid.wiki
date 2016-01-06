@@ -80,6 +80,8 @@ scope.$on( 'ngGridEventStartCellEdit', function () { elm.focus(); } ); //focus t
 angular.element( elm ).bind( 'blur', function () { scope.$emit( 'ngGridEventEndCellEdit' ); } ); //when leaving the input element, emit the 'end cell edit' event
 ```
 
+Remember also to name the form as 'inputForm' in order to enable CANCEL EDIT and END EDIT differentiation based on form validation.
+
 __Header Cell Templates__
 ***
 Default Header Cell Template:
