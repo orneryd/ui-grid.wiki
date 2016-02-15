@@ -42,7 +42,7 @@
         enableCellSelection: false, // no more in v3.0.+
 
         //Enable or disable resizing of columns
-        enableColumnResize: false,
+        enableColumnResizing: false,
 
         //Enable or disable reordering of columns
         enableColumnReordering: false,  // no more in v3.0.+
