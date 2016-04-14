@@ -1,4 +1,4 @@
-ui-grid emits events up the scope to anyone who decides to listen to them:
+ng-grid emits events up the scope to anyone who decides to listen to them:
 
 
 When Columns are re-ordered you get an array of all the columns in their current state.
