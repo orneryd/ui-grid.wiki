@@ -7,7 +7,7 @@ Customizable options with default values:
 * ```visible: true```
 * ```field: "foo"``` Can also be a property path on your data model. "foo.bar.myField", "Name.First", etc..
 * ```displayName: "Pretty Foo"```
-* ```sortable: true```
+* ```enableSorting: true```
 * ```resizable: true```
 * ```groupable: true``` allows the column to be grouped with drag and drop, but has no effect on gridOptions.groups
 * ```pinnable: true``` allows the column to be pinned when enablePinning is set to true
