@@ -37,13 +37,13 @@ __Cell Templates__
 ***
 Default Cell Template:
 ```html
-<div class="ngCellText" ng-class="col.colIndex()"><span ng-cell-text>{{row.getProperty(col.field)}}</span></div>
+<div class="ui-grid-cell-contents" >{{grid.getCellValue(row, col)}}</div>
 ```
 Example:
 ```javascript
     $scope.gridOptions = {
         data: self.myData,
-        columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90, cellTemplate: '<div class="ui-grid-cell-contents">{{row.entity[col.field]}}</div>' },
+        columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90, cellTemplate: '<div class="ui-grid-cell-contents" >{{grid.getCellValue(row, col)}}</div>' },
                      { field: 'lastName', displayName: 'Last Name', width: 80 },
                      { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' } ]
  };
