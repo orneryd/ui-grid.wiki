@@ -1,7 +1,7 @@
 __Column Definition Options__
 ***
 Customizable options with default values:
-* ```name: (mandatory) each column should have a name, although for backward compatibility with 2.x name can be omitted if field is present```
+* ```name: "Pretty Foo" (mandatory) each column should have a name, although for backward compatibility with 2.x name can be omitted if field is present```
 * ```width: 60```
 * ```minWidth: 50```
 * ```maxWidth: 9000```
