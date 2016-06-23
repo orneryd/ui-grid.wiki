@@ -76,8 +76,8 @@ If you search for the 'ngInput' directive in ng-grid's source code, you will fin
 An example (used for ng-input directive):
 
 ```
-scope.$on( 'ngGridEventStartCellEdit', function () { elm.focus(); } ); //focus the input element on 'start cell edit'
-angular.element( elm ).bind( 'blur', function () { scope.$emit( 'ngGridEventEndCellEdit' ); } ); //when leaving the input element, emit the 'end cell edit' event
+scope.$on( 'uiGridEventStartCellEdit', function () { elm.focus(); } ); //focus the input element on 'start cell edit'
+angular.element( elm ).bind( 'blur', function () { scope.$emit( 'uiGridEventEndCellEdit' ); } ); //when leaving the input element, emit the 'end cell edit' event
 ```
 
 Remember also to name the form as 'inputForm' in order to enable CANCEL EDIT and END EDIT differentiation based on form validation.
