@@ -1,3 +1,5 @@
+Check latest default templates at [ui-grid/templates](https://github.com/angular-ui/ui-grid/tree/master/src/templates/ui-grid)
+
 __Row Templates__
 ***
 Default Row Template:
