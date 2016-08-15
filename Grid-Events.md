@@ -37,19 +37,19 @@ $scope.$emit('ngGridEventSorted', SortedColumn);
 ```
 
 ## Edit Events
-### ngGridEventStartCellEdit
+### uiGridEventBeginCellEdit
 When an editable cell gets focus, this event is broadcast by the ngCellHasFocus directive. Any custom edit templates should either:
 * implement ng-input directive which listens for this event 
 * listen for this event from a custom directive and put the embedded editor into edit mode.
 
 ```javascript
-     scope.$on('ngGridEventStartCellEdit', function () {
+     scope.$on('uiGridEventBeginCellEdit', function () {
                 elm.focus();
                 elm.select();
             });
 ```
 
-### ngGridEventEndCellEdit
+### uiGridEventEndCellEdit
 When an editable cell has completed editing, this event should be emitted by the editor directive (ng-input by default).  ngCellHasFocus subscribes to this event and takes steps to stop editing the cell.
 
 Your controller or directive could also listen for this event to take any needed actions when a cell has finished editing.
@@ -57,6 +57,6 @@ Your controller or directive could also listen for this event to take any needed
 From an editor directive
 ```javascript
     angular.element(elm).bind('blur', function () {
-                scope.$emit('ngGridEventEndCellEdit');
+                scope.$emit('uiGridEventEndCellEdit');
             });
 ```
