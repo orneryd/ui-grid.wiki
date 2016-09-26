@@ -24,7 +24,7 @@ From an editor directive
             });
 ```
 ## Grid Events
-TODO: This part of the wiki is out of date and these events are not being emitted
+TODO: Update this section. This part of the wiki is out of date and these events are not being emitted
 
 ~~ui-grid emits events up the scope to anyone who decides to listen to them:~~
 
