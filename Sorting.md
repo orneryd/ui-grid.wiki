@@ -12,7 +12,7 @@ We tried to make ng-grid do as good a job as sorting your data as possible by in
 If you have a custom sorting algorithm you can specify that in a column definition:
 ```javascript
     var srirachaSauce = 1;
-    var myAwesomeSortFn = function(a,b){
+    var myAwesomeSortFn = function(a, b, rowA, rowB, direction){
         if (a == b) return 0;
         if (a < b) return -1;
         return srirachaSauce;
