@@ -6,7 +6,7 @@ Customizable options with default values:
 * ```minWidth: 50```
 * ```maxWidth: 9000```
 * ```visible: true```
-* ```field: "foo"``` Can also be a property path on your data model. "foo.bar.myField", "Name.First", etc..
+* ```field: "foo"``` Can also be a property path on your data model. "foo.bar.myField", "Name.First", etc. (Note: If your entity has a field named "2016.01 Score" then this will be interpreted as a path and that column will appear blank, even though the filters may work).
 * ```displayName: "Pretty Foo"```
 * ```enableSorting: true```
 * ```enableFiltering: true```
