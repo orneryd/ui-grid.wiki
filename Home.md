@@ -24,5 +24,5 @@ Check out the [Examples](http://angular-ui.github.io/ui-grid/#basic)
 A forkable starter template for duplicating issues is available here in a plunker: http://plnkr.co/edit/6I7luM
 
 ***
-#### Interested in Contributing or Building ng-grid yourself? ####
-Check out [Contributing to ng-grid](https://github.com/angular-ui/ui-grid/wiki/Contributing-to-ng-grid)
+#### Interested in Contributing or Building ui-grid yourself? ####
+Check out [Contributing to ui-grid](https://github.com/angular-ui/ui-grid/wiki/Contributing-to-ui-grid)
