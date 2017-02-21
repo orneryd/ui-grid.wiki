@@ -1,5 +1,5 @@
 
-## Edit Events
+## Edit Events ([Link on API Docs](http://ui-grid.info/docs/#/api/ui.grid.edit.api:PublicApi#events))
 ### uiGridEventBeginCellEdit
 When an editable cell gets focus, this event is broadcast by the ngCellHasFocus directive. Any custom edit templates should either:
 * implement ng-input directive which listens for this event 
