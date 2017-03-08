@@ -53,6 +53,7 @@ Special note on percentages:
 
 You can go over 100% of grid width, this is intended. If you have a grid 1000px wide with 4 columns, You can specify each column to be 50% width. This will result in each column being 500px wide and the Viewport overflowing as intended.
 ***
+[DEPRECATED-- as of ~v4 columnDefs can not be defined as a string]
 you can also pass the string name of the scope object that contains the column definitions like this:
 ```javascript
     $scope.myDefs = [{ field: 'firstName', displayName: 'First Name', width: "*", resizable: false},
