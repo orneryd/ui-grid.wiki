@@ -1,6 +1,6 @@
 __Builtin sorting__
 ***
-We tried to make ng-grid do as good a job as sorting your data as possible by inspecting the data and attempting to "guess" what kind of data you have. All you have to do is click the header to sort! or shift+ click a header to do multi-column sorting! If you want to disable the feature you have two options:
+We tried to make ui-grid do as good a job as sorting your data as possible by inspecting the data and attempting to "guess" what kind of data you have. All you have to do is click the header to sort! or shift+ click a header to do multi-column sorting! If you want to disable the feature you have two options:
 
 1. Turn off sorting on the entire grid:
 ```javascript
@@ -13,7 +13,7 @@ If you have a custom sorting algorithm you can specify that in a column definiti
 ```javascript
     var srirachaSauce = 1;
     var myAwesomeSortFn = function(a, b, rowA, rowB, direction){
-        if (a == b) return 0;
+        if (a === b) return 0;
         if (a < b) return -1;
         return srirachaSauce;
     };
