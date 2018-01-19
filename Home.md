@@ -3,10 +3,10 @@
 #### Getting Started ####
 **Old**: Try the [Getting Started](https://github.com/angular-ui/ui-grid/wiki/Getting-started) Page
 
-**New**: Try the [Getting Started](http://ui-grid.info/docs/#/tutorial/101_intro) Page
+**New**: Try the [Getting Started](http://ui-grid.info/docs/#!/tutorial/101_intro) Page
 ***
 #### Advanced Features ####
-Check these out:
+Check these out for the old ng-grid documentation:
 
 * [Configuration Options](https://github.com/angular-ui/ui-grid/wiki/Configuration-Options)
 * [Defining Columns](https://github.com/angular-ui/ui-grid/wiki/Defining-columns)
@@ -17,7 +17,7 @@ Check these out:
 
 ***
 #### Examples ####
-Check out the [Examples](http://angular-ui.github.io/ui-grid/#basic)
+Check out the [Examples](http://ui-grid.info/docs/#!/tutorial/101_intro)
 
 ***
 #### Submitting Issues ####
