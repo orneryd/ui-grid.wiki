@@ -1,4 +1,4 @@
-#Welcome to ui-grid!#
+# Welcome to ui-grid! #
 
 #### Getting Started ####
 **Old**: Try the [Getting Started](https://github.com/angular-ui/ui-grid/wiki/Getting-started) Page
